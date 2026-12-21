@@ -60,7 +60,7 @@ Também sou estrategista digital, videomaker e já atuei em mais de 15 campanhas
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/marcelobr)
 - ✉️ Email: contato@integrasac.com.br
-- 🌐 [intergrasac.com.br](https://intergrasac.com.br)
+- 🌐 [integrasac.com.br](https://integrasac.com.br)
 
 ---
 
